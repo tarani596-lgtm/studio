@@ -1,3 +1,124 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "movie1",
+      "description": "Action movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1760800185553-120f11121066?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhY3Rpb24lMjB0aHJpbGxlcnxlbnwwfHx8fDE3NjIyMDQyNTN8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "action thriller"
+    },
+    {
+      "id": "movie2",
+      "description": "Sci-Fi movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1601315488950-3b5047998b38?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzY2llbmNlJTIwZmljdGlvbnxlbnwwfHx8fDE3NjIzMTQ3NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "science fiction"
+    },
+    {
+      "id": "movie3",
+      "description": "Romance movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1559435578-231f6137aac5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxyb21hbnRpYyUyMGNvdXBsZXxlbnwwfHx8fDE3NjIzMTAxMjV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "romantic couple"
+    },
+    {
+      "id": "movie4",
+      "description": "Comedy movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1593793602373-ca02114d4a3f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxmdW5ueSUyMGZhY2V8ZW58MHx8fHwxNzYyMjU5ODA2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "funny face"
+    },
+    {
+      "id": "movie5",
+      "description": "Horror movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1736884374494-cfd176825e32?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxzY2FyeSUyMGRhcmt8ZW58MHx8fHwxNzYyMjA0NjYzfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "scary dark"
+    },
+    {
+      "id": "movie6",
+      "description": "Thriller movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1670594892736-1adb22736a5d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdXNwZW5zZWZ1bCUyMHNoYWRvd3xlbnwwfHx8fDE3NjIzMTQ3NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "suspenseful shadow"
+    },
+    {
+      "id": "movie7",
+      "description": "Adventure movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1544860579-45c85211e8c4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxlcGljJTIwbGFuZHNjYXBlfGVufDB8fHx8MTc2MjIxMDIwNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "epic landscape"
+    },
+    {
+      "id": "movie8",
+      "description": "Fantasy movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1636170287101-d95881b37d66?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYWdpY2FsJTIwZm9yZXN0fGVufDB8fHx8MTc2MjIwMDQ2OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "magical forest"
+    },
+    {
+      "id": "movie9",
+      "description": "Crime movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1542498654-ddaa225d12c0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxkZXRlY3RpdmUlMjBub2lyfGVufDB8fHx8MTc2MjMxNDc0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "detective noir"
+    },
+    {
+      "id": "movie10",
+      "description": "Drama movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1659598086265-4728c6fbce19?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxlbW90aW9uYWwlMjBwb3J0cmFpdHxlbnwwfHx8fDE3NjIzMTQ3NDh8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "emotional portrait"
+    },
+    {
+      "id": "movie11",
+      "description": "Cyberpunk movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1470217957101-da7150b9b681?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmdXR1cmlzdGljJTIwY2l0eXxlbnwwfHx8fDE3NjIyOTgzNDl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "futuristic city"
+    },
+    {
+      "id": "movie12",
+      "description": "Space Opera movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1620002093372-0b57618cfdf5?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxnYWxheHklMjBzcGFjZXNoaXBzfGVufDB8fHx8MTc2MjMxNDc0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "galaxy spaceships"
+    },
+    {
+      "id": "movie13",
+      "description": "Romantic Comedy movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1687800093999-3b5de8b50631?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxsYXVnaGluZyUyMGNvdXBsZXxlbnwwfHx8fDE3NjIyMDUxMTV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "laughing couple"
+    },
+    {
+      "id": "movie14",
+      "description": "Slapstick Comedy movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1730139278169-bd6ded34828c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxzaWxseSUyMGV4cHJlc3Npb258ZW58MHx8fHwxNzYyMzE0NzQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "silly expression"
+    },
+    {
+      "id": "movie15",
+      "description": "Psychological Horror movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1611385104263-5a3b94951346?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxkaXN0b3J0ZWQlMjBmYWNlfGVufDB8fHx8MTc2MjMxNDc0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "distorted face"
+    },
+    {
+      "id": "movie16",
+      "description": "Action Comedy movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1632908363595-096c4d714c0f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxleHBsb3Npb25zJTIwZnVubnl8ZW58MHx8fHwxNzYyMzE0NzQ4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "explosions funny"
+    },
+    {
+      "id": "movie17",
+      "description": "Historical Drama movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1578402534670-060521960d9d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx2aW50YWdlJTIwcG9ydHJhaXR8ZW58MHx8fHwxNzYyMjA5MTc1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "vintage portrait"
+    },
+    {
+      "id": "movie18",
+      "description": "Dystopian Sci-Fi movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1761461535428-5573006318bf?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxvcHByZXNzaXZlJTIwYXJjaGl0ZWN0dXJlfGVufDB8fHx8MTc2MjMxNDc0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "oppressive architecture"
+    },
+    {
+      "id": "movie19",
+      "description": "Supernatural Thriller movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1761214172972-d063c0a257d4?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxnaG9zdGx5JTIwZmlndXJlfGVufDB8fHx8MTc2MjI3NDIzNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ghostly figure"
+    },
+    {
+      "id": "movie20",
+      "description": "Teen Romance movie poster",
+      "imageUrl": "https://images.unsplash.com/photo-1651539381550-edd356f74e3a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8eW91bmclMjBsb3ZlfGVufDB8fHx8MTc2MjMxNDc0OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "young love"
+    }
+  ]
 }
